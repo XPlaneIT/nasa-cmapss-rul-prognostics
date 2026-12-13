@@ -1,4 +1,4 @@
-# ✈️ Aircraft Engine RUL Prediction (NASA C-MAPSS)
+# Aircraft Engine RUL Prediction (NASA C-MAPSS)
 
 **Predicting when turbofan engines fail—before they actually do.**  
 Every code block inside the notebook is heavily commented and written in plain English so anyone can follow along effortlessly. *(In fact, if you find the intuition hard to grasp, I’ll personally refund 100% of the time you spent reading it.)*
@@ -20,7 +20,9 @@ Instead of just chasing average accuracy (**RMSE**), this project optimizes **op
 
 | Hybrid Evaluation (`FD001`) | 2D Live Fleet Health State Map |
 | :---: | :---: |
-| ![Hybrid Evaluation](images/hybrid_fd001_evaluation.png) | ![Live 2D Health Map](images/live_2d_health_map.png) |
+| ![Hybrid Evaluation](<img width="3900" height="1500" alt="hybrid_fd001_evaluation" src="https://github.com/user-attachments/assets/f81929eb-116c-4888-80ba-796e4a083ef9" />
+) | ![Live 2D Health Map](<img width="2700" height="1800" alt="live_2d_health_map" src="https://github.com/user-attachments/assets/ddce14d4-d8df-42e1-b36a-3f2afa9ec1d9" />
+) |
 
 ---
 
