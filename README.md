@@ -20,9 +20,8 @@ Instead of just chasing average accuracy (**RMSE**), this project optimizes **op
 
 | Hybrid Evaluation (`FD001`) | 2D Live Fleet Health State Map |
 | :---: | :---: |
-| ![Hybrid Evaluation](<img width="3900" height="1500" alt="hybrid_fd001_evaluation" src="https://github.com/user-attachments/assets/f81929eb-116c-4888-80ba-796e4a083ef9" />
-) | ![Live 2D Health Map](<img width="2700" height="1800" alt="live_2d_health_map" src="https://github.com/user-attachments/assets/ddce14d4-d8df-42e1-b36a-3f2afa9ec1d9" />
-) |
+| <img width="450" alt="hybrid_fd001_evaluation" src="https://github.com/user-attachments/assets/f81929eb-116c-4888-80ba-796e4a083ef9" /> | <img width="380" alt="live_2d_health_map" src="https://github.com/user-attachments/assets/ddce14d4-d8df-42e1-b36a-3f2afa9ec1d9" /> |
+
 
 ---
 
