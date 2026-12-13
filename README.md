@@ -32,10 +32,3 @@ Instead of just chasing average accuracy (**RMSE**), this project optimizes **op
 
 ---
 
-### ⚡ Quickstart
-```bash
-git clone https://github.com
-cd nasa-cmapss-rul-prognostics
-pip install -r requirements.txt
-```
-Drop the NASA C-MAPSS `.txt` files into `data/` and run `notebooks/cmapss_rul_v1.ipynb`.
